@@ -28,47 +28,11 @@
 
 17\. Most Customers from Los-Angeles(107)(21.4%) and Lowest Customer count from New York(92)(18.4%).
 
-18\. Highest median income come from New York($115K)(21.06%) and lowest Income from the Phoenix($106K)(19.49%). 
+18\. Highest median income come from New York($115K)(21.06%) and lowest Income from the Phoenix($106K)(19.49%).
 
 19\. Highest median age is from Chicago and Phoenix(49) and Lowest median Age is from Houston and Los Angeles(45).
 
 20\. Median Max age 74 contains  by Chicago, Houston and Los Angeles (74) and median lowest age contains by New York and Phoenix(73).
 
 21\. Month Wise Late, Missed and On-Time by location in Clustered Columns chart.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
