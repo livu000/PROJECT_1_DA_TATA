@@ -659,20 +659,20 @@ SELECT DISTINCT(
 FROM delinquency_prediction_dataset
 WHERE Employment_Status IS NOT NULL;
 -- AFTER PREVIOUS PERFORM ACTUAL TABLE MODIFICATION
-UPDATE delinquency_prediction_dataset
-SET Employment_Status = 
-	CASE 
-		WHEN LOWER(TRIM(Employment_Status)) IN ('EMP', 'employed')
-			THEN 'Employed'
-		WHEN LOWER(TRIM(Employment_Status)) IN ('retired')
-			THEN 'Retired'
-		WHEN LOWER(TRIM(Employment_Status)) IN ('self-employed')
-			THEN 'Self-Employed'
-		WHEN LOWER(TRIM(Employment_Status)) IN ('unemployed')
-			THEN 'Unemployed'
-		ELSE TRIM(Employment_Status) OR 'x' 
-	END
-WHERE Employment_Status IS NOT NULL;
+-- UPDATE delinquency_prediction_dataset
+-- SET Employment_Status = 
+-- 	CASE 
+-- 		WHEN LOWER(TRIM(Employment_Status)) IN ('EMP', 'employed')
+-- 			THEN 'Employed'
+-- 		WHEN LOWER(TRIM(Employment_Status)) IN ('retired')
+-- 			THEN 'Retired'
+-- 		WHEN LOWER(TRIM(Employment_Status)) IN ('self-employed')
+-- 			THEN 'Self-Employed'
+-- 		WHEN LOWER(TRIM(Employment_Status)) IN ('unemployed')
+-- 			THEN 'Unemployed'
+-- 		ELSE TRIM(Employment_Status) OR 'x' 
+-- 	END
+-- WHERE Employment_Status IS NOT NULL;
 -- Check standardization of Employment_Status after UPDATE (Safe Done) 
 SELECT DISTINCT(Employment_Status)
 FROM delinquency_prediction_dataset;
@@ -795,6 +795,9 @@ FROM delinquency_prediction_dataset
 GROUP BY Age
 ORDER BY Total_missed_payments DESC;
 -- 
+
+
+
 
 
 -- To view all Table records 
